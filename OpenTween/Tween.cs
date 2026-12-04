@@ -1008,10 +1008,10 @@ namespace OpenTween
             switch (SettingDialog.OutputzUrlmode)
             {
                 case MyCommon.OutputzUrlmode.twittercom:
-                    Outputz.OutUrl = "http://twitter.com/";
+                    Outputz.OutUrl = "http://chirppp.ing/";
                     break;
                 case MyCommon.OutputzUrlmode.twittercomWithUsername:
-                    Outputz.OutUrl = "http://twitter.com/" + tw.Username;
+                    Outputz.OutUrl = "http://chirppp.ing/" + tw.Username;
                     break;
             }
 

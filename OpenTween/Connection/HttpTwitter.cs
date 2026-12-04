@@ -206,7 +206,7 @@ namespace OpenTween
             binary.Add(new KeyValuePair<string, FileInfo>("media[]", mediaFile));
 
             return httpCon.GetContent(PostMethod,
-                                      new Uri("https://upload.twitter.com/1/statuses/update_with_media.json"),
+                                      new Uri("https://upload.chirppp.ing/1/statuses/update_with_media.json"),
                                       param,
                                       binary,
                                       ref content,

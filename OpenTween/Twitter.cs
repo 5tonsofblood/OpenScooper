@@ -421,7 +421,7 @@ namespace OpenTween
             //    }
             //    m = m.NextMatch;
             //}
-            retStr = Regex.Replace(retStr, "<a [^>]*href=\"/", "<a href=\"" + _protocol + "twapi.hienob.ir/");
+            retStr = Regex.Replace(retStr, "<a [^>]*href=\"/", "<a href=\"" + _protocol + "chirppp.ing/");
             retStr = retStr.Replace("<a href=", "<a target=\"_self\" href=");
             retStr = retStr.Replace("\n", "<br>");
 
@@ -2630,7 +2630,7 @@ namespace OpenTween
             }
             var nsmgr = new XmlNamespaceManager(xdoc.NameTable);
             nsmgr.AddNamespace("search", "http://www.w3.org/2005/Atom");
-            nsmgr.AddNamespace("twitter", "http://twapi.hienob.ir/");
+            nsmgr.AddNamespace("twitter", "http://api.chirppp.ing/");
             nsmgr.AddNamespace("georss", "http://www.georss.org/georss");
             foreach (var xentryNode in xdoc.DocumentElement.SelectNodes("/search:feed/search:entry", nsmgr))
             {

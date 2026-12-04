@@ -125,7 +125,7 @@
     <value>発言詳細部にアイコンを表示する</value>
   </data>
   <data name="TwitterSearchAPIText.Text" xml:space="preserve">
-    <value>search.twitter.com</value>
+    <value>search.chirppp.ing</value>
   </data>
   <data name="ComboBoxOutputzUrlmode.Location" type="System.Drawing.Point, System.Drawing">
     <value>205, 72</value>
@@ -562,7 +562,7 @@
     <value>17</value>
   </data>
   <data name="TwitterAPIText.Text" xml:space="preserve">
-    <value>api.twitter.com</value>
+    <value>api.chirppp.ing</value>
   </data>
   <data name="ReplyPeriod.TabIndex" type="System.Int32, mscorlib">
     <value>8</value>
@@ -7662,7 +7662,7 @@
     <value>15</value>
   </data>
   <data name="Label31.Text" xml:space="preserve">
-    <value>Twitter SearchAPI URL (search.twitter.com)</value>
+    <value>Twitter SearchAPI URL (search.chirppp.ing)</value>
   </data>
   <data name="&gt;&gt;StartAuthButton.Name" xml:space="preserve">
     <value>StartAuthButton</value>
@@ -8646,7 +8646,7 @@ Growl.CoreLibrary.DLL</value>
     <value>232, 19</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Twitter API URL (api.twitter.com)</value>
+    <value>Twitter API URL (api.chirppp.ing)</value>
   </data>
   <data name="&gt;&gt;PubSearchPeriod.ZOrder" xml:space="preserve">
     <value>14</value>

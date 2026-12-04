@@ -800,7 +800,7 @@
     <value>215, 12</value>
   </data>
   <data name="Label31.Text" xml:space="preserve">
-    <value>Search API URL (search.twitter.com)</value>
+    <value>Search API URL (search.chirppp.ing)</value>
   </data>
   <data name="TwitterAPIText.Size" type="System.Drawing.Size, System.Drawing">
     <value>143, 21</value>
