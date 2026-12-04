@@ -51,7 +51,7 @@ namespace OpenTween
         private string descriptionTxt;
         private string recentPostTxt;
 
-        private const string Mainpath = "http://twitter.com/";
+        private const string Mainpath = "http://chirppp.ing/";
         private const string Followingpath = "/following";
         private const string Followerspath = "/followers";
         private const string Favpath = "/favorites";
@@ -394,8 +394,8 @@ namespace OpenTween
             {
                 e.Cancel = true;
 
-                if (e.Url.AbsoluteUri.StartsWith("http://twitter.com/search?q=%23") ||
-                    e.Url.AbsoluteUri.StartsWith("https://twitter.com/search?q=%23"))
+                if (e.Url.AbsoluteUri.StartsWith("http://chirppp.ing/search?q=%23") ||
+                    e.Url.AbsoluteUri.StartsWith("https://chirppp.ing/search?q=%23"))
                 {
                     //ハッシュタグの場合は、タブで開く
                     string urlStr = HttpUtility.UrlDecode(e.Url.AbsoluteUri);
@@ -407,7 +407,7 @@ namespace OpenTween
                 }
                 else
                 {
-                    Match m = Regex.Match(e.Url.AbsoluteUri, @"^https?://twitter.com/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)$");
+                    Match m = Regex.Match(e.Url.AbsoluteUri, @"^https?://chirppp.ing/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)$");
                     if (AppendSettingDialog.Instance.OpenUserTimeline && m.Success && MyOwner.IsTwitterId(m.Result("${ScreenName}")))
                     {
                         MyOwner.AddNewTabForUserTimeline(m.Result("${ScreenName}"));

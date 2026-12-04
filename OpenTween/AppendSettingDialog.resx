@@ -4330,7 +4330,7 @@
     <value>Hindi</value>
   </data>
   <data name="ComboBoxOutputzUrlmode.Items" xml:space="preserve">
-    <value>twitter.com</value>
+    <value>chirppp.ing</value>
   </data>
   <data name="ComboBoxTranslateLanguage.Items63" xml:space="preserve">
     <value>Icelandic</value>
@@ -5241,7 +5241,7 @@
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="ComboBoxOutputzUrlmode.Items1" xml:space="preserve">
-    <value>twitter.com/username</value>
+    <value>chirppp.ing/username</value>
   </data>
   <data name="Label47.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>

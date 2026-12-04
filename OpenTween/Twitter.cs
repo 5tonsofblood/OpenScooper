@@ -1406,7 +1406,7 @@ namespace OpenTween
                     return "Err:" + res.ToString() + "(" + MethodBase.GetCurrentMethod().Name + ")";
             }
 
-            //http://twitter.com/statuses/show/id.xml APIを発行して本文を取得
+            //http://chirppp.ing/statuses/show/id.xml APIを発行して本文を取得
 
             //var content = "";
             content = "";
@@ -2537,7 +2537,7 @@ namespace OpenTween
 
 
             //MRTとかに対応のためツイート内にあるツイートを指すURLを取り込む
-            var ma = Regex.Matches(tab.RelationTargetPost.Text, "title=\"https?://twitter.com/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/(?<StatusId>[0-9]+))\"");
+            var ma = Regex.Matches(tab.RelationTargetPost.Text, "title=\"https?://chirppp.ing/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/(?<StatusId>[0-9]+))\"");
             foreach (Match _match in ma)
             {
                 Int64 _statusId;
@@ -3903,7 +3903,7 @@ namespace OpenTween
                                                           {
                                                               _hashList.Add("#" + mh.Result("$3"));
                                                           }
-                                                          return mh.Result("$1") + "<a href=\"" + _protocol + "twitter.com/search?q=%23" + mh.Result("$3") + "\">" + mh.Result("$2$3") + "</a>";
+                                                          return mh.Result("$1") + "<a href=\"" + _protocol + "chirppp.ing/search?q=%23" + mh.Result("$3") + "\">" + mh.Result("$2$3") + "</a>";
                                                       }),
                                                   RegexOptions.IgnoreCase);
 
@@ -3967,7 +3967,8 @@ namespace OpenTween
                                    new EntityInfo {StartIndex = ent.Indices[0],
                                                    EndIndex = ent.Indices[1],
                                                    Text = hash,
-                                                   Html = "<a href=\"" + _protocol + "twitter.com/search?q=%23" + ent.Text + "\">" + hash + "</a>"});
+                                                   Html = "<a href=\"" + _protocol + "chirppp.ing/search?q=%23" + ent.Text + "\">" + hash + "</a>"
+                                   });
                         lock (LockObj)
                         {
                             _hashList.Add("#" + ent.Text);

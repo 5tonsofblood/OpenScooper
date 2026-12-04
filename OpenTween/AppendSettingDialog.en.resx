@@ -880,10 +880,10 @@ Periodic fetching, Timeline/Mentions/DM, and Post&amp;Fetch function is disable.
     <value>Show Relational tweet</value>
   </data>
   <data name="ListDoubleClickActionComboBox.Items5" xml:space="preserve">
-    <value>Open user's home of twitter.com</value>
+    <value>Open user's home of chirppp.ing</value>
   </data>
   <data name="ListDoubleClickActionComboBox.Items6" xml:space="preserve">
-    <value>Open status of twitter.com</value>
+    <value>Open status of chirppp.ing</value>
   </data>
   <data name="ListDoubleClickActionComboBox.Items7" xml:space="preserve">
     <value>Not bihavier</value>

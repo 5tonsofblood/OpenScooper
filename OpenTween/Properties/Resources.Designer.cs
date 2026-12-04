@@ -1467,7 +1467,7 @@ namespace OpenTween.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;a href=&quot;http://twitter.com/&quot; rel=&quot;nofollow&quot;&gt;Keitai Mail&lt;/a&gt;.
+        ///   Looks up a localized string similar to &lt;a href=&quot;http://chirppp.ing/&quot; rel=&quot;nofollow&quot;&gt;Keitai Mail&lt;/a&gt;.
         /// </summary>
         internal static string KeitaiMailSourceString {
             get {
@@ -3115,7 +3115,7 @@ namespace OpenTween.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;a href=&quot;http://twitter.com/&quot; rel=&quot;nofollow&quot;&gt;web&lt;/a&gt;.
+        ///   Looks up a localized string similar to &lt;a href=&quot;http://chirppp.ing/&quot; rel=&quot;nofollow&quot;&gt;web&lt;/a&gt;.
         /// </summary>
         internal static string WebSourceString {
             get {
