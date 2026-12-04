@@ -34,7 +34,7 @@ namespace OpenTween
 {
     public class HttpOAuthApiProxy : HttpConnectionOAuth
     {
-        private const string _apiHost = "twapi.hienob.ir";
+        private const string _apiHost = "api.chirppp.ing";
         private static string _proxyHost = "";
 
         public static string ProxyHost

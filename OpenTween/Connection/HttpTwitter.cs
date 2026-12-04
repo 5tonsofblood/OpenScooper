@@ -39,10 +39,10 @@ namespace OpenTween
         ///<summary>
         ///OAuthのアクセストークン取得先URI
         ///</summary>
-        private const string AccessTokenUrlXAuth = "http://twapi.hienob.ir/oauth/access_token";
-        private const string RequestTokenUrl = "http://twapi.hienob.ir/oauth/request_token";
-        private const string AuthorizeUrl = "http://twapi.hienob.ir/oauth/authorize";
-        private const string AccessTokenUrl = "http://twapi.hienob.ir/oauth/access_token";
+        private const string AccessTokenUrlXAuth = "https://api.chirppp.ing/oauth/access_token";
+        private const string RequestTokenUrl = "https://api.chirppp.ing/oauth/request_token";
+        private const string AuthorizeUrl = "https://api.chirppp.ing/oauth/authorize";
+        private const string AccessTokenUrl = "https://api.chirppp.ing/oauth/access_token";
 
         private static string _protocol = "http://";
 
