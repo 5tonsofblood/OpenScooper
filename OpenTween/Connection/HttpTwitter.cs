@@ -39,10 +39,10 @@ namespace OpenTween
         ///<summary>
         ///OAuthのアクセストークン取得先URI
         ///</summary>
-        private const string AccessTokenUrlXAuth = "https://api.chirppp.ing/oauth/access_token";
-        private const string RequestTokenUrl = "https://api.chirppp.ing/oauth/request_token";
-        private const string AuthorizeUrl = "https://api.chirppp.ing/oauth/authorize";
-        private const string AccessTokenUrl = "https://api.chirppp.ing/oauth/access_token";
+        private const string AccessTokenUrlXAuth = "https://api.twitter.com/oauth/access_token";
+        private const string RequestTokenUrl = "https://api.twitter.com/oauth/request_token";
+        private const string AuthorizeUrl = "https://api.twitter.com/oauth/authorize";
+        private const string AccessTokenUrl = "https://api.twitter.com/oauth/access_token";
 
         private static string _protocol = "http://";
 
@@ -206,7 +206,7 @@ namespace OpenTween
             binary.Add(new KeyValuePair<string, FileInfo>("media[]", mediaFile));
 
             return httpCon.GetContent(PostMethod,
-                                      new Uri("https://upload.chirppp.ing/1/statuses/update_with_media.json"),
+                                      new Uri("https://upload.twitter.com/1/statuses/update_with_media.json"),
                                       param,
                                       binary,
                                       ref content,
@@ -953,10 +953,10 @@ namespace OpenTween
         }
 
         #region Proxy API
-        private static string _twitterUrl = "api.chirppp.ing";
-        private static string _TwitterSearchUrl = "search.chirppp.ing";
-        private static string _twitterUserStreamUrl = "userstream.chirppp.ing";
-        private static string _twitterStreamUrl = "stream.chirppp.ing";
+        private static string _twitterUrl = "api.twitter.com";
+        private static string _TwitterSearchUrl = "search.twitter.com";
+        private static string _twitterUserStreamUrl = "userstream.twitter.com";
+        private static string _twitterStreamUrl = "stream.twitter.com";
 
         private Uri CreateTwitterUri(string path)
         {

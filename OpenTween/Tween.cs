@@ -1008,10 +1008,10 @@ namespace OpenTween
             switch (SettingDialog.OutputzUrlmode)
             {
                 case MyCommon.OutputzUrlmode.twittercom:
-                    Outputz.OutUrl = "http://chirppp.ing/";
+                    Outputz.OutUrl = "http://twitter.com/";
                     break;
                 case MyCommon.OutputzUrlmode.twittercomWithUsername:
-                    Outputz.OutUrl = "http://chirppp.ing/" + tw.Username;
+                    Outputz.OutUrl = "http://twitter.com/" + tw.Username;
                     break;
             }
 
@@ -3418,15 +3418,15 @@ namespace OpenTween
         private void MoveToHomeToolStripMenuItem_Click(object sender, EventArgs e)
         {
             if (_curList.SelectedIndices.Count > 0)
-                OpenUriAsync("http://chirppp.ing/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName);
+                OpenUriAsync("http://twitter.com/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName);
             else if (_curList.SelectedIndices.Count == 0)
-                OpenUriAsync("http://chirppp.ing/");
+                OpenUriAsync("http://twitter.com/");
         }
 
         private void MoveToFavToolStripMenuItem_Click(object sender, EventArgs e)
         {
             if (_curList.SelectedIndices.Count > 0)
-                OpenUriAsync("http://chirppp.ing/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName + "/favorites");
+                OpenUriAsync("http://twitter.com/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName + "/favorites");
         }
 
         private void Tween_ClientSizeChanged(object sender, EventArgs e)
@@ -4175,10 +4175,10 @@ namespace OpenTween
                     switch (SettingDialog.OutputzUrlmode)
                     {
                         case MyCommon.OutputzUrlmode.twittercom:
-                            Outputz.OutUrl = "http://chirppp.ing/";
+                            Outputz.OutUrl = "http://twitter.com/";
                             break;
                         case MyCommon.OutputzUrlmode.twittercomWithUsername:
-                            Outputz.OutUrl = "http://chirppp.ing/" + tw.Username;
+                            Outputz.OutUrl = "http://twitter.com/" + tw.Username;
                             break;
                     }
 
@@ -4234,8 +4234,8 @@ namespace OpenTween
             {
                 e.Cancel = true;
 
-                if (e.Url.AbsoluteUri.StartsWith("http://chirppp.ing/search?q=%23") ||
-                   e.Url.AbsoluteUri.StartsWith("https://chirppp.ing/search?q=%23"))
+                if (e.Url.AbsoluteUri.StartsWith("http://twitter.com/search?q=%23") ||
+                   e.Url.AbsoluteUri.StartsWith("https://twitter.com/search?q=%23"))
                 {
                     //ハッシュタグの場合は、タブで開く
                     string urlStr = HttpUtility.UrlDecode(e.Url.AbsoluteUri);
@@ -4250,7 +4250,7 @@ namespace OpenTween
                 }
                 else
                 {
-                    Match m = Regex.Match(e.Url.AbsoluteUri, "^https?://chirppp.ing/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)$");
+                    Match m = Regex.Match(e.Url.AbsoluteUri, "^https?://twitter.com/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)$");
                     if (m.Success && IsTwitterId(m.Result("${ScreenName}")))
                     {
                         // Ctrlを押しながらリンクをクリックした場合は設定と逆の動作をする
@@ -5940,9 +5940,9 @@ namespace OpenTween
             {
                 PostClass post = _statuses[_curTab.Text, _curList.SelectedIndices[0]];
                 if (post.RetweetedId == 0)
-                    OpenUriAsync("http://chirppp.ing/" + post.ScreenName + "/status/" + post.StatusId.ToString());
+                    OpenUriAsync("http://twitter.com/" + post.ScreenName + "/status/" + post.StatusId.ToString());
                 else
-                    OpenUriAsync("http://chirppp.ing/" + post.ScreenName + "/status/" + post.RetweetedId.ToString());
+                    OpenUriAsync("http://twitter.com/" + post.ScreenName + "/status/" + post.RetweetedId.ToString());
             }
         }
 
@@ -6127,7 +6127,7 @@ namespace OpenTween
                     mc = Regex.Match(src, "^https?://");
                     if (!mc.Success)
                     {
-                        src = src.Insert(0, "http://chirppp.ing");
+                        src = src.Insert(0, "http://twitter.com");
                     }
                     SourceLinkLabel.Tag = src;
                 }
@@ -6527,14 +6527,14 @@ namespace OpenTween
                         case Keys.H:
                             // Webページを開く動作
                             if (_curList.SelectedIndices.Count > 0)
-                                OpenUriAsync("http://chirppp.ing/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName);
+                                OpenUriAsync("http://twitter.com/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName);
                             else if (_curList.SelectedIndices.Count == 0)
-                                OpenUriAsync("http://chirppp.ing/");
+                                OpenUriAsync("http://twitter.com/");
                             return true;
                         case Keys.G:
                             // Webページを開く動作
                             if (_curList.SelectedIndices.Count > 0)
-                                OpenUriAsync("http://chirppp.ing/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName + "/favorites");
+                                OpenUriAsync("http://twitter.com/" + GetCurTabPost(_curList.SelectedIndices[0]).ScreenName + "/favorites");
                             return true;
                         case Keys.O:
                             // Webページを開く動作
@@ -7025,9 +7025,9 @@ namespace OpenTween
                 if (!isDm)
                 {
                     if (post.RetweetedId > 0)
-                        sb.AppendFormat("{0}:{1} [http://chirppp.ing/{0}/status/{2}]{3}", post.ScreenName, post.TextFromApi, post.RetweetedId, Environment.NewLine);
+                        sb.AppendFormat("{0}:{1} [http://twitter.com/{0}/status/{2}]{3}", post.ScreenName, post.TextFromApi, post.RetweetedId, Environment.NewLine);
                     else
-                        sb.AppendFormat("{0}:{1} [http://chirppp.ing/{0}/status/{2}]{3}", post.ScreenName, post.TextFromApi, post.StatusId, Environment.NewLine);
+                        sb.AppendFormat("{0}:{1} [http://twitter.com/{0}/status/{2}]{3}", post.ScreenName, post.TextFromApi, post.StatusId, Environment.NewLine);
                 }
                 else
                 {
@@ -7067,9 +7067,9 @@ namespace OpenTween
             {
                 PostClass post = _statuses[_curTab.Text, idx];
                 if (post.RetweetedId > 0)
-                    sb.AppendFormat("http://chirppp.ing/{0}/status/{1}{2}", post.ScreenName, post.RetweetedId, Environment.NewLine);
+                    sb.AppendFormat("http://twitter.com/{0}/status/{1}{2}", post.ScreenName, post.RetweetedId, Environment.NewLine);
                 else
-                    sb.AppendFormat("http://chirppp.ing/{0}/status/{1}{2}", post.ScreenName, post.StatusId, Environment.NewLine);
+                    sb.AppendFormat("http://twitter.com/{0}/status/{1}{2}", post.ScreenName, post.StatusId, Environment.NewLine);
             }
             if (sb.Length > 0)
             {
@@ -7472,14 +7472,14 @@ namespace OpenTween
                     }
                     catch (InvalidOperationException)
                     {
-                        OpenUriAsync("http://chirppp.ing/" + inReplyToUser + "/statuses/" + inReplyToId.ToString());
+                        OpenUriAsync("http://twitter.com/" + inReplyToUser + "/statuses/" + inReplyToId.ToString());
                         return;
                     }
                 }
                 else
                 {
                     this.StatusLabel.Text = r;
-                    OpenUriAsync("http://chirppp.ing/" + inReplyToUser + "/statuses/" + inReplyToId.ToString());
+                    OpenUriAsync("http://twitter.com/" + inReplyToUser + "/statuses/" + inReplyToId.ToString());
                     return;
                 }
             }
@@ -9278,8 +9278,8 @@ namespace OpenTween
                 }
                 if (string.IsNullOrEmpty(openUrlStr)) return;
 
-                if (openUrlStr.StartsWith("http://chirppp.ing/search?q=") ||
-                    openUrlStr.StartsWith("https://chirppp.ing/search?q="))
+                if (openUrlStr.StartsWith("http://twitter.com/search?q=") ||
+                    openUrlStr.StartsWith("https://twitter.com/search?q="))
                 {
                     //ハッシュタグの場合は、タブで開く
                     string urlStr = HttpUtility.UrlDecode(openUrlStr);
@@ -9291,7 +9291,7 @@ namespace OpenTween
                 }
                 else
                 {
-                    Match m = Regex.Match(openUrlStr, "^https?://chirppp.ing/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)$");
+                    Match m = Regex.Match(openUrlStr, "^https?://twitter.com/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)$");
                     if (SettingDialog.OpenUserTimeline && m.Success && IsTwitterId(m.Result("${ScreenName}")))
                         this.AddNewTabForUserTimeline(m.Result("${ScreenName}"));
                     else
@@ -9685,7 +9685,7 @@ namespace OpenTween
             {
                 if (MyCommon.IsKeyDown(Keys.Shift))
                 {
-                    OpenUriAsync("http://chirppp.ing/" + _curPost.InReplyToUser + "/status/" + _curPost.InReplyToStatusId.ToString());
+                    OpenUriAsync("http://twitter.com/" + _curPost.InReplyToUser + "/status/" + _curPost.InReplyToStatusId.ToString());
                     return;
                 }
                 if (_statuses.ContainsKey(_curPost.InReplyToStatusId))
@@ -9702,7 +9702,7 @@ namespace OpenTween
                         MessageBox.Show(repPost.ScreenName + " / " + repPost.Nickname + "   (" + repPost.CreatedAt.ToString() + ")" + Environment.NewLine + repPost.TextFromApi);
                         return;
                     }
-                    OpenUriAsync("http://chirppp.ing/" + _curPost.InReplyToUser + "/status/" + _curPost.InReplyToStatusId.ToString());
+                    OpenUriAsync("http://twitter.com/" + _curPost.InReplyToUser + "/status/" + _curPost.InReplyToStatusId.ToString());
                 }
             }
         }
@@ -10371,7 +10371,7 @@ namespace OpenTween
                     SearchAtPostsDetailToolStripMenuItem.Enabled = false;
                 }
 
-                if (Regex.IsMatch(this._postBrowserStatusText, @"^https?://chirppp.ing/search\?q=%23"))
+                if (Regex.IsMatch(this._postBrowserStatusText, @"^https?://twitter.com/search\?q=%23"))
                     UseHashtagMenuItem.Enabled = true;
                 else
                     UseHashtagMenuItem.Enabled = false;
@@ -10405,7 +10405,7 @@ namespace OpenTween
                 SelectionTranslationToolStripMenuItem.Enabled = true;
             }
             //発言内に自分以外のユーザーが含まれてればフォロー状態全表示を有効に
-            MatchCollection ma = Regex.Matches(this.PostBrowser.DocumentText, @"href=""https?://chirppp.ing/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/[0-9]+)?""");
+            MatchCollection ma = Regex.Matches(this.PostBrowser.DocumentText, @"href=""https?://twitter.com/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/[0-9]+)?""");
             bool fAllFlag = false;
             foreach (Match mu in ma)
             {
@@ -10921,7 +10921,7 @@ namespace OpenTween
             status = Regex.Replace(status, @"<a target=""_self"" href=""(?<url>[^""]+)"" title=""(?<title>[^""]+)""[^>]*>(?<link>[^<]+)</a>", "${title}");
 
             //その他のリンク(@IDなど)を置き換える
-            status = Regex.Replace(status, @"@<a target=""_self"" href=""https?://chirppp.ing/(#!/)?(?<url>[^""]+)""[^>]*>(?<link>[^<]+)</a>", "@${url}");
+            status = Regex.Replace(status, @"@<a target=""_self"" href=""https?://twitter.com/(#!/)?(?<url>[^""]+)""[^>]*>(?<link>[^<]+)</a>", "@${url}");
             //ハッシュタグ
             status = Regex.Replace(status, @"<a target=""_self"" href=""(?<url>[^""]+)""[^>]*>(?<link>[^<]+)</a>", "${link}");
             //<br>タグ除去
@@ -11323,7 +11323,7 @@ namespace OpenTween
 
         private string GetUserId()
         {
-            Match m = Regex.Match(this._postBrowserStatusText, @"^https?://chirppp.ing/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/[0-9]+)?$");
+            Match m = Regex.Match(this._postBrowserStatusText, @"^https?://twitter.com/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/[0-9]+)?$");
             if (m.Success && IsTwitterId(m.Result("${ScreenName}")))
                 return m.Result("${ScreenName}");
             else
@@ -11350,7 +11350,7 @@ namespace OpenTween
 
         private void FriendshipAllMenuItem_Click(object sender, EventArgs e)
         {
-            MatchCollection ma = Regex.Matches(this.PostBrowser.DocumentText, @"href=""https?://chirppp.ing/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/[0-9]+)?""");
+            MatchCollection ma = Regex.Matches(this.PostBrowser.DocumentText, @"href=""https?://twitter.com/(#!/)?(?<ScreenName>[a-zA-Z0-9_]+)(/status(es)?/[0-9]+)?""");
             List<string> ids = new List<string>();
             foreach (Match mu in ma)
             {
@@ -11530,7 +11530,7 @@ namespace OpenTween
                 PostClass post = GetCurTabPost(_curList.SelectedIndices[0]);
                 if (post.RetweetedId > 0)
                 {
-                    OpenUriAsync("http://chirppp.ing/" + GetCurTabPost(_curList.SelectedIndices[0]).RetweetedBy);
+                    OpenUriAsync("http://twitter.com/" + GetCurTabPost(_curList.SelectedIndices[0]).RetweetedBy);
                 }
             }
         }
@@ -11664,7 +11664,7 @@ namespace OpenTween
 
         private void UseHashtagMenuItem_Click(object sender, EventArgs e)
         {
-            Match m = Regex.Match(this._postBrowserStatusText, @"^https?://chirppp.ing/search\?q=%23(?<hash>.+)$");
+            Match m = Regex.Match(this._postBrowserStatusText, @"^https?://twitter.com/search\?q=%23(?<hash>.+)$");
             if (m.Success)
             {
                 HashMgr.SetPermanentHash("#" + m.Result("${hash}"));
@@ -12189,7 +12189,7 @@ namespace OpenTween
         {
             if (NameLabel.Tag != null)
             {
-                OpenUriAsync("http://chirppp.ing/" + NameLabel.Tag.ToString());
+                OpenUriAsync("http://twitter.com/" + NameLabel.Tag.ToString());
             }
         }
 
@@ -12966,7 +12966,7 @@ namespace OpenTween
 
         private void OpenOwnHomeMenuItem_Click(object sender, EventArgs e)
         {
-            OpenUriAsync("http://chirppp.ing/" + tw.Username);
+            OpenUriAsync("http://twitter.com/" + tw.Username);
         }
 
         private void doTranslation(string str)

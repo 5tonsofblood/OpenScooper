@@ -415,7 +415,7 @@
     <value>http://yats-data.com/yats/search?query={0}</value>
   </data>
   <data name="SearchItem4Url" xml:space="preserve">
-    <value>http://search.chirppp.ing/search?q={0}</value>
+    <value>http://search.twitter.com/search?q={0}</value>
   </data>
   <data name="SetFiltersText1" xml:space="preserve">
     <value>[User: {0}]  </value>
@@ -1021,7 +1021,7 @@
     <value>Lambda Expression Syntax Check</value>
   </data>
   <data name="KeitaiMailSourceString" xml:space="preserve">
-    <value>&lt;a href="http://chirppp.ing/" rel="nofollow"&gt;Keitai Mail&lt;/a&gt;</value>
+    <value>&lt;a href="http://twitter.com/" rel="nofollow"&gt;Keitai Mail&lt;/a&gt;</value>
   </data>
   <data name="NiconicoInfoText1" xml:space="preserve">
     <value>Title:</value>

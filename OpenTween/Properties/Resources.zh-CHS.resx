@@ -415,7 +415,7 @@
     <value>http://yats-data.com/yats/search?query={0}</value>
   </data>
   <data name="SearchItem4Url" xml:space="preserve">
-    <value>http://search.chirppp.ing/search?q={0}</value>
+    <value>http://search.twitter.com/search?q={0}</value>
   </data>
   <data name="SetFiltersText1" xml:space="preserve">
     <value>[用户: {0}]  </value>

@@ -446,7 +446,7 @@
     <value>http://yats-data.com/yats/search?query={0}</value>
   </data>
   <data name="SearchItem4Url" xml:space="preserve">
-    <value>http://search.chirppp.ing/search?q={0}</value>
+    <value>http://search.twitter.com/search?q={0}</value>
   </data>
   <data name="SetFiltersText1" xml:space="preserve">
     <value>[ユーザ･･･{0}]  </value>
@@ -1013,10 +1013,10 @@
     <value>取得発言数は20～100件を指定してください。</value>
   </data>
   <data name="KeitaiMailSourceString" xml:space="preserve">
-    <value>&lt;a href="http://chirppp.ing/" rel="nofollow"&gt;Keitai Mail&lt;/a&gt;</value>
+    <value>&lt;a href="http://twitter.com/" rel="nofollow"&gt;Keitai Mail&lt;/a&gt;</value>
   </data>
   <data name="WebSourceString" xml:space="preserve">
-    <value>&lt;a href="http://chirppp.ing/" rel="nofollow"&gt;web&lt;/a&gt;</value>
+    <value>&lt;a href="http://twitter.com/" rel="nofollow"&gt;web&lt;/a&gt;</value>
   </data>
   <data name="RetweetLimitText" xml:space="preserve">
     <value>一度にRetweetできるのは15件までです</value>

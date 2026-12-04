@@ -84,7 +84,7 @@ namespace OpenTween
         {
             if (EventList.SelectedIndices.Count != 0 && _filterdEventSource[EventList.SelectedIndices[0]] != null)
             {
-                ((TweenMain)this.Owner).OpenUriAsync("http://chirppp.ing/" + _filterdEventSource[EventList.SelectedIndices[0]].Username);
+                ((TweenMain)this.Owner).OpenUriAsync("http://twitter.com/" + _filterdEventSource[EventList.SelectedIndices[0]].Username);
             }
         }
 

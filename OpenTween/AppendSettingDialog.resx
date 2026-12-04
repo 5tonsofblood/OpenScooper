@@ -125,7 +125,7 @@
     <value>発言詳細部にアイコンを表示する</value>
   </data>
   <data name="TwitterSearchAPIText.Text" xml:space="preserve">
-    <value>search.chirppp.ing</value>
+    <value>search.twitter.com</value>
   </data>
   <data name="ComboBoxOutputzUrlmode.Location" type="System.Drawing.Point, System.Drawing">
     <value>205, 72</value>
@@ -562,7 +562,7 @@
     <value>17</value>
   </data>
   <data name="TwitterAPIText.Text" xml:space="preserve">
-    <value>api.chirppp.ing</value>
+    <value>api.twitter.com</value>
   </data>
   <data name="ReplyPeriod.TabIndex" type="System.Int32, mscorlib">
     <value>8</value>
@@ -4330,7 +4330,7 @@
     <value>Hindi</value>
   </data>
   <data name="ComboBoxOutputzUrlmode.Items" xml:space="preserve">
-    <value>chirppp.ing</value>
+    <value>twitter.com</value>
   </data>
   <data name="ComboBoxTranslateLanguage.Items63" xml:space="preserve">
     <value>Icelandic</value>
@@ -5241,7 +5241,7 @@
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="ComboBoxOutputzUrlmode.Items1" xml:space="preserve">
-    <value>chirppp.ing/username</value>
+    <value>twitter.com/username</value>
   </data>
   <data name="Label47.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
@@ -7662,7 +7662,7 @@
     <value>15</value>
   </data>
   <data name="Label31.Text" xml:space="preserve">
-    <value>Twitter SearchAPI URL (search.chirppp.ing)</value>
+    <value>Twitter SearchAPI URL (search.twitter.com)</value>
   </data>
   <data name="&gt;&gt;StartAuthButton.Name" xml:space="preserve">
     <value>StartAuthButton</value>
@@ -8646,7 +8646,7 @@ Growl.CoreLibrary.DLL</value>
     <value>232, 19</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Twitter API URL (api.chirppp.ing)</value>
+    <value>Twitter API URL (api.twitter.com)</value>
   </data>
   <data name="&gt;&gt;PubSearchPeriod.ZOrder" xml:space="preserve">
     <value>14</value>

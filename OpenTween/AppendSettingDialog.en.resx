@@ -507,7 +507,7 @@ This file is released for developers in Growl for Windows web site.</value>
     <value>This account will accept, and answer demanding and inquiring besides the upgrade and useful information are passed on.</value>
   </data>
   <data name="CreateAccountButton.Text" xml:space="preserve">
-    <value>Sign up for Chirp account</value>
+    <value>Sign up for Twitter account</value>
   </data>
   <data name="StartAuthButton.Text" xml:space="preserve">
     <value>Start Authentiation</value>
@@ -880,10 +880,10 @@ Periodic fetching, Timeline/Mentions/DM, and Post&amp;Fetch function is disable.
     <value>Show Relational tweet</value>
   </data>
   <data name="ListDoubleClickActionComboBox.Items5" xml:space="preserve">
-    <value>Open user's home of chirppp.ing</value>
+    <value>Open user's home of twitter.com</value>
   </data>
   <data name="ListDoubleClickActionComboBox.Items6" xml:space="preserve">
-    <value>Open status of chirppp.ing</value>
+    <value>Open status of twitter.com</value>
   </data>
   <data name="ListDoubleClickActionComboBox.Items7" xml:space="preserve">
     <value>Not bihavier</value>

@@ -2392,7 +2392,7 @@ namespace OpenTween
 
         private void CreateAccountButton_Click(object sender, EventArgs e)
         {
-            this.OpenUrl("https://chirppp.ing/");
+            this.OpenUrl("https://twitter.com/signup");
         }
 
         private void CheckAutoConvertUrl_CheckedChanged(object sender, EventArgs e)

@@ -46,7 +46,7 @@ namespace OpenTween
 
         private void AuthWebBrowser_DocumentCompleted(object sender, WebBrowserDocumentCompletedEventArgs e)
         {
-            if (this.AuthWebBrowser.Url.OriginalString == "https://api.chirppp.ing/oauth/authorize")
+            if (this.AuthWebBrowser.Url.OriginalString == "https://api.twitter.com/oauth/authorize")
             {
                 Regex rg = new Regex("<code>(\\d+)</code>");
                 Match m = rg.Match(this.AuthWebBrowser.DocumentText);
