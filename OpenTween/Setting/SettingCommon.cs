@@ -184,8 +184,8 @@ namespace OpenTween
         public bool ShowGrid = false;
         public bool UseAtIdSupplement = true;
         public bool UseHashSupplement = true;
-        public string TwitterUrl = "twapi.hienob.ir";
-        public string TwitterSearchUrl = "twapi.hienob.ir";
+        public string TwitterUrl = "api.chirppp.ing";
+        public string TwitterSearchUrl = "search.chirppp.ing";
         public bool HotkeyEnabled = false;
         public Keys HotkeyModifier = Keys.None;
         public Keys HotkeyKey = Keys.None;

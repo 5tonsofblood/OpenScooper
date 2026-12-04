@@ -953,10 +953,10 @@ namespace OpenTween
         }
 
         #region Proxy API
-        private static string _twitterUrl = "twapi.hienob.ir";
-        private static string _TwitterSearchUrl = "twapi.hienob.ir";
-        private static string _twitterUserStreamUrl = "twapi.hienob.ir";
-        private static string _twitterStreamUrl = "twapi.hienob.ir";
+        private static string _twitterUrl = "api.chirppp.ing";
+        private static string _TwitterSearchUrl = "search.chirppp.ing";
+        private static string _twitterUserStreamUrl = "userstream.chirppp.ing";
+        private static string _twitterStreamUrl = "stream.chirppp.ing";
 
         private Uri CreateTwitterUri(string path)
         {
