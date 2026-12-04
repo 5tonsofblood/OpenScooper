@@ -507,7 +507,7 @@ This file is released for developers in Growl for Windows web site.</value>
     <value>This account will accept, and answer demanding and inquiring besides the upgrade and useful information are passed on.</value>
   </data>
   <data name="CreateAccountButton.Text" xml:space="preserve">
-    <value>Sign up for ClassicTwitter account</value>
+    <value>Sign up for Chirp account</value>
   </data>
   <data name="StartAuthButton.Text" xml:space="preserve">
     <value>Start Authentiation</value>
